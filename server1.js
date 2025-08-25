@@ -6,7 +6,7 @@ const port = 3000;
 app.use(express.json());
 
 // Dados simulados (como se fosse um banco de dados)
-let usuarios = [
+let maquinas = [
   { id: 1, maquina: 'abc', temperatura: '100', umidade: '90%', pressao: '150' },
   { id: 2, maquina: 'abd', temperatura: 103, umidade: '88%', pressao: 152 },
   { id: 3, maquina: 'abc', temperatura: 99, umidade: '92%', pressao: 148 },
@@ -93,3 +93,4 @@ app.delete('/maquinas/:id', (req, res) => {
 app.listen(port, () => {
   console.log(`🚀 Servidor rodando em http://localhost:${port}`);
 });
+
